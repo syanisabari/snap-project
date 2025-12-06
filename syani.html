@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="syani.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.js"></script>
+    <script src="https://unpkg.com/ml5@1/dist/ml5.js"></script>
+
+</head>
+
+<body>
+    <div class="left">
+        <h2>filters</h2>
+        <label class="card upload-card">
+            <input type="file" accept="image/*" onchange="uploadFilter(event)">
+            <img src="OIP.jpeg" >
+            <p>upload filter</p>
+        </label>
+        <div class="card" onclick="selectFilter('cat.jpeg')">
+            <img src="cat.jpeg">
+            <p>cat filter</p>
+        </div>
+        <div class="card" onclick="selectFilter('cat1.jpeg')">
+            <img src="cat1.jpeg" >
+            <p>cat filter</p>
+        </div>
+        <div class="card" onclick="selectFilter('h.jpeg')">
+            <img src="g.jpeg" >
+            <p>cat filter</p>
+        </div>
+        <div class="card" onclick="selectFilter('g.jpeg')">
+            <img src="h.jpeg" >
+            <p>cat filter</p>
+        </div>
+    </div>
+    <div class="right">
+        <div id="canvas-holder">
+
+        </div>
+        <button onclick="capturePhoto()">capture</button>
+
+    </div>
+    <script src="syani.js"></script>
+</body>
+
+</html>

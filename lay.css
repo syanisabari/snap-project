@@ -1,0 +1,70 @@
+body{
+    background-color:grey;
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:18px;
+    justify-items: center;
+    animation: fadeUp 1s ease-in-out;
+}
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 18px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+.card img:hover{
+    transform: scale(1.15)rotate(1deg);
+    box-shadow: 0 0 25px rgba(0,255,255, 0.7);
+}
+.card img:active{
+    transform: scale(0.95);
+}
+button{
+    padding:12px 25px;
+    font-size: 16px;
+    margin-top: 20px;
+    background: linear-gradient(45deg,#00f2fe,#4facfe);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(79,172,254,0.6);
+}
+.left{
+    /* display: flex; */
+    flex-wrap: wrap;
+    gap:10px
+}
+.right{
+    /* display: flex; */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items:center;
+    
+
+}
